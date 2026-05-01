@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Bold modern lounge">
+  <rect width="600" height="400" fill="#3a2f24"/>
+  <rect y="290" width="600" height="110" fill="#1f1812"/>
+  <!-- Light fixture -->
+  <line x1="300" y1="0" x2="300" y2="60" stroke="#d4a35a" stroke-width="2"/>
+  <ellipse cx="300" cy="80" rx="80" ry="14" fill="#d4a35a"/>
+  <!-- Sofa -->
+  <rect x="80" y="240" width="440" height="80" rx="20" fill="#c39167"/>
+  <rect x="100" y="220" width="80" height="60" rx="12" fill="#fffaf2"/>
+  <rect x="420" y="220" width="80" height="60" rx="12" fill="#88a47b"/>
+  <!-- Wall art -->
+  <rect x="220" y="100" width="160" height="100" fill="#fffaf2" stroke="#d4a35a" stroke-width="3"/>
+  <circle cx="270" cy="150" r="22" fill="#c39167"/>
+  <rect x="320" y="130" width="40" height="60" fill="#88a47b"/>
+  <!-- Side table -->
+  <rect x="40" y="260" width="40" height="60" fill="#d4a35a"/>
+  <circle cx="60" cy="250" r="10" fill="#fffaf2"/>
+</svg>

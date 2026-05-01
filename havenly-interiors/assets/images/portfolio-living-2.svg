@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Warm classic living room">
+  <rect width="600" height="400" fill="#efe2ca"/>
+  <rect y="290" width="600" height="110" fill="#7c5b3a"/>
+  <!-- Big arch -->
+  <path d="M120,80 Q300,20 480,80 L480,260 L120,260 Z" fill="#fffaf2" stroke="#8a6a48" stroke-width="3"/>
+  <path d="M150,90 Q300,40 450,90 L450,250 L150,250 Z" fill="#dfe9ef"/>
+  <!-- Sofa -->
+  <rect x="140" y="280" width="320" height="70" rx="18" fill="#3a2f24"/>
+  <rect x="160" y="270" width="60" height="40" rx="10" fill="#c39167"/>
+  <rect x="380" y="270" width="60" height="40" rx="10" fill="#d4a35a"/>
+  <!-- Coffee table -->
+  <ellipse cx="300" cy="370" rx="140" ry="14" fill="#5a4128"/>
+</svg>

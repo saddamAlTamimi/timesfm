@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" role="img" aria-label="Design studio illustration">
+  <defs>
+    <linearGradient id="bg2" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#f8f0e1"/>
+      <stop offset="100%" stop-color="#ead6b6"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="480" fill="url(#bg2)"/>
+  <!-- Desk -->
+  <rect x="60" y="320" width="480" height="20" fill="#8a6a48"/>
+  <rect x="80" y="340" width="20" height="120" fill="#8a6a48"/>
+  <rect x="500" y="340" width="20" height="120" fill="#8a6a48"/>
+  <!-- Mood board -->
+  <rect x="100" y="60" width="200" height="240" rx="8" fill="#fffaf2" stroke="#8a6a48" stroke-width="3"/>
+  <rect x="120" y="80" width="60" height="60" rx="4" fill="#c39167"/>
+  <rect x="190" y="80" width="50" height="40" rx="4" fill="#3a2f24"/>
+  <rect x="120" y="150" width="80" height="50" rx="4" fill="#dfe9ef"/>
+  <rect x="210" y="130" width="70" height="80" rx="4" fill="#88a47b"/>
+  <rect x="120" y="210" width="160" height="20" rx="4" fill="#d4a35a"/>
+  <rect x="120" y="240" width="100" height="14" rx="2" fill="#b89878"/>
+  <rect x="120" y="262" width="140" height="14" rx="2" fill="#b89878"/>
+  <!-- Lamp -->
+  <line x1="380" y1="320" x2="380" y2="220" stroke="#3a2f24" stroke-width="3"/>
+  <path d="M360,220 L400,220 L390,190 L370,190 Z" fill="#d4a35a"/>
+  <!-- Books -->
+  <rect x="430" y="270" width="14" height="50" fill="#7c5b3a"/>
+  <rect x="446" y="260" width="14" height="60" fill="#3a2f24"/>
+  <rect x="462" y="280" width="14" height="40" fill="#c39167"/>
+  <!-- Plant -->
+  <rect x="320" y="280" width="40" height="40" rx="4" fill="#7c5b3a"/>
+  <path d="M340,280 C320,250 350,230 340,210 C360,230 360,265 340,280 Z" fill="#6f8c66"/>
+  <!-- Coffee -->
+  <ellipse cx="430" cy="318" rx="20" ry="4" fill="#3a2f24" opacity="0.3"/>
+  <rect x="412" y="295" width="36" height="24" rx="4" fill="#fffaf2"/>
+  <path d="M448,300 Q460,308 448,316" stroke="#fffaf2" stroke-width="3" fill="none"/>
+</svg>

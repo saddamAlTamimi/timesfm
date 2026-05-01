@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Compact studio apartment">
+  <rect width="600" height="400" fill="#f5ecdf"/>
+  <rect y="290" width="600" height="110" fill="#b89878"/>
+  <!-- Kitchen -->
+  <rect x="40" y="120" width="200" height="40" fill="#3a2f24"/>
+  <rect x="40" y="160" width="200" height="120" fill="#fffaf2" stroke="#8a6a48" stroke-width="2"/>
+  <line x1="100" y1="160" x2="100" y2="280" stroke="#8a6a48"/>
+  <line x1="180" y1="160" x2="180" y2="280" stroke="#8a6a48"/>
+  <line x1="40" y1="220" x2="240" y2="220" stroke="#8a6a48"/>
+  <!-- Living -->
+  <rect x="260" y="220" width="280" height="60" rx="14" fill="#c39167"/>
+  <rect x="280" y="200" width="60" height="40" rx="8" fill="#3a2f24"/>
+  <rect x="430" y="200" width="60" height="40" rx="8" fill="#88a47b"/>
+  <!-- Pendant -->
+  <line x1="400" y1="0" x2="400" y2="80" stroke="#3a2f24" stroke-width="2"/>
+  <ellipse cx="400" cy="100" rx="22" ry="14" fill="#d4a35a"/>
+  <!-- Plant -->
+  <rect x="540" y="220" width="30" height="40" rx="4" fill="#7c5b3a"/>
+  <path d="M555,220 C535,190 565,170 555,150 C575,170 575,205 555,220 Z" fill="#6f8c66"/>
+</svg>

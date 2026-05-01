@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Luxury walnut dining">
+  <rect width="600" height="400" fill="#e9d6b6"/>
+  <rect y="300" width="600" height="100" fill="#7c5b3a"/>
+  <!-- Wall paneling -->
+  <rect x="40" y="40" width="520" height="240" fill="#fffaf2"/>
+  <line x1="170" y1="40" x2="170" y2="280" stroke="#8a6a48" stroke-width="3"/>
+  <line x1="300" y1="40" x2="300" y2="280" stroke="#8a6a48" stroke-width="3"/>
+  <line x1="430" y1="40" x2="430" y2="280" stroke="#8a6a48" stroke-width="3"/>
+  <!-- Round table -->
+  <ellipse cx="300" cy="320" rx="200" ry="40" fill="#3a2f24"/>
+  <ellipse cx="300" cy="310" rx="200" ry="38" fill="#5a4128"/>
+  <!-- Chairs -->
+  <rect x="100" y="240" width="60" height="80" rx="14" fill="#c39167"/>
+  <rect x="440" y="240" width="60" height="80" rx="14" fill="#c39167"/>
+  <rect x="270" y="220" width="60" height="60" rx="14" fill="#c39167"/>
+  <!-- Pendant -->
+  <line x1="300" y1="0" x2="300" y2="80" stroke="#3a2f24" stroke-width="2"/>
+  <ellipse cx="300" cy="100" rx="50" ry="20" fill="#d4a35a"/>
+</svg>

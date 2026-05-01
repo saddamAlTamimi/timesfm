@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Contact &amp; Book a Consultation — Havenly Interiors</title>
+  <meta name="description" content="Tell us about your project and book a free 30-minute discovery call with the Havenly Interiors team." />
+  <meta name="theme-color" content="#3a2f24" />
+  <meta property="og:title" content="Contact Havenly Interiors" />
+  <meta property="og:description" content="Book a free design discovery call with the Havenly Interiors team." />
+  <meta property="og:image" content="assets/images/contact-illustration.svg" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" /></noscript>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a href="#main" class="visually-hidden">Skip to main content</a>
+
+  <header class="site-header" data-open="false">
+    <div class="container nav">
+      <a href="index.html" class="brand"><img src="assets/icons/logo.svg" alt="" width="36" height="36" /><span>Havenly<small>Interiors Studio</small></span></a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-controls="primary-nav" aria-expanded="false"><span></span></button>
+      <nav id="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="gadgets.html">Design Gadgets</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-cta"><a class="btn btn-primary" href="#consultation-form">Start now</a></div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="breadcrumb">Studio · Contact</p>
+        <h1>Tell us about your project.</h1>
+        <p class="lead" style="margin-inline:auto;margin-top:1rem;">Share a few details about your space and our studio will respond within one business day with a tailored next-step plan.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split">
+        <div class="reveal">
+          <span class="eyebrow">Consultation Request</span>
+          <h2>Free 30-minute discovery call.</h2>
+          <p>We use this form to understand your space, lifestyle, timeline, and budget before our first conversation — so we can come prepared with the right questions.</p>
+          <img src="assets/images/contact-illustration.svg" alt="Illustration of mood boards, color swatches, and a floor plan on a designer's table" class="mt-3" style="border-radius: var(--radius-xl); box-shadow: var(--shadow-soft);" />
+        </div>
+
+        <form class="form" data-contact-form id="consultation-form" novalidate aria-label="Consultation request form">
+          <div class="field">
+            <label for="name">Full name <span class="req">*</span></label>
+            <input id="name" name="name" type="text" autocomplete="name" required />
+            <span class="error" aria-live="polite"></span>
+          </div>
+
+          <div class="form-row cols-2">
+            <div class="field">
+              <label for="email">Email <span class="req">*</span></label>
+              <input id="email" name="email" type="email" autocomplete="email" required />
+              <span class="error" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="phone">Phone</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" />
+              <span class="error" aria-live="polite"></span>
+            </div>
+          </div>
+
+          <div class="form-row cols-2">
+            <div class="field">
+              <label for="project">Project type <span class="req">*</span></label>
+              <select id="project" name="project" required>
+                <option value="">Select a project type</option>
+                <option>Single Room Refresh</option>
+                <option>Whole Home Design</option>
+                <option>Renovation Support</option>
+                <option>New Build</option>
+                <option>Online Consultation</option>
+              </select>
+              <span class="error" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="room">Room type</label>
+              <select id="room" name="room">
+                <option value="">Select a room</option>
+                <option>Living Room</option>
+                <option>Bedroom</option>
+                <option>Dining Room</option>
+                <option>Home Office</option>
+                <option>Kitchen</option>
+                <option>Bathroom</option>
+                <option>Whole Home</option>
+              </select>
+              <span class="error" aria-live="polite"></span>
+            </div>
+          </div>
+
+          <div class="form-row cols-2">
+            <div class="field">
+              <label for="budget">Budget range <span class="req">*</span></label>
+              <select id="budget" name="budget" required>
+                <option value="">Select a budget</option>
+                <option>Under $10,000</option>
+                <option>$10,000 — $25,000</option>
+                <option>$25,000 — $50,000</option>
+                <option>$50,000 — $100,000</option>
+                <option>$100,000+</option>
+              </select>
+              <span class="error" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="style">Preferred style</label>
+              <select id="style" name="style">
+                <option value="">Not sure yet</option>
+                <option>Modern Minimalism</option>
+                <option>Contemporary Luxury</option>
+                <option>Japandi Natural</option>
+                <option>Warm Classic</option>
+                <option>Bold Modern</option>
+              </select>
+              <span class="error" aria-live="polite"></span>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="message">Tell us about your project <span class="req">*</span></label>
+            <textarea id="message" name="message" required placeholder="What do you love about your home today, what would you change, and when would you like to start?"></textarea>
+            <span class="error" aria-live="polite"></span>
+          </div>
+
+          <div class="flex">
+            <button type="submit" class="btn btn-primary btn-arrow">Request consultation</button>
+            <a href="services.html" class="btn btn-secondary">See services</a>
+          </div>
+
+          <div class="form-status" data-form-status role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Studio</span>
+          <h2>Visit, call, or write.</h2>
+        </div>
+        <div class="grid grid-3">
+          <article class="card reveal">
+            <h3>Studio</h3>
+            <p>14 Walnut Lane, Suite 4<br />Greenwood, NY 10001</p>
+            <p>By appointment only.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Studio Hours</h3>
+            <p>Monday – Friday: 9:00 – 18:00<br />Saturday: by appointment<br />Sunday: closed</p>
+          </article>
+          <article class="card reveal">
+            <h3>Direct</h3>
+            <p><a href="mailto:hello@havenly-interiors.com">hello@havenly-interiors.com</a><br /><a href="tel:+15551234567">+1 (555) 123-4567</a></p>
+            <p>Average response time: 1 business day.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">FAQ</span>
+          <h2>Common questions before we start.</h2>
+        </div>
+        <div class="faq">
+          <details class="reveal">
+            <summary>Do you take projects outside our city?</summary>
+            <p>Yes. We accept select full-service projects nationwide and offer fully remote online consultations worldwide.</p>
+          </details>
+          <details class="reveal">
+            <summary>What does a typical project cost?</summary>
+            <p>Single-room engagements start at around $4,000 in design fees. Whole-home full-service projects are scoped after the discovery call. Furnishings and construction are separate from design fees and itemized for full transparency.</p>
+          </details>
+          <details class="reveal">
+            <summary>How long does a project take?</summary>
+            <p>Single rooms typically run 4–8 weeks from kickoff to install. Whole homes are 3–9 months depending on scope, lead times, and renovation requirements.</p>
+          </details>
+          <details class="reveal">
+            <summary>Can we use existing furniture?</summary>
+            <p>Absolutely. We start every project with an audit of what already works, what can be reupholstered or moved, and what needs replacing.</p>
+          </details>
+          <details class="reveal">
+            <summary>Do you handle construction or just design?</summary>
+            <p>We are a design studio. We collaborate closely with vetted contractors and architects on the build side, but we do not act as a general contractor.</p>
+          </details>
+          <details class="reveal">
+            <summary>Is the discovery call really free?</summary>
+            <p>Yes. The 30-minute call is free, with no obligation. We use it to confirm fit and outline a clear next step.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <h2>Prefer to talk?</h2>
+          <p>Our team is happy to hop on a quick call before any forms. Same response time, no commitment.</p>
+          <a href="tel:+15551234567" class="btn btn-gold btn-arrow">Call the studio</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand" style="color: var(--color-cream);"><img src="assets/icons/logo.svg" alt="" width="36" height="36" /><span>Havenly<small>Interiors Studio</small></span></a>
+          <p class="mt-2">A premium interior design studio building calm, intelligent homes with warm materials, layered lighting, and considered styling.</p>
+          <div class="socials" aria-label="Follow Havenly Interiors">
+            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+            <a href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9 21l3-9"/><path d="M9 12c0-2 2-4 4-4 2 0 3 1 3 3 0 2-2 5-4 5-1 0-2-1-2-2"/></svg></a>
+            <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 10v8M8 6.5v.5M12 18v-5a2 2 0 0 1 4 0v5M12 18v-8"/></svg></a>
+            <a href="#" aria-label="Houzz"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v18M18 3v18M6 12h12"/></svg></a>
+          </div>
+        </div>
+        <div><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div><h4>Services</h4><ul><li><a href="services.html">Concept Design</a></li><li><a href="services.html">Space Planning</a></li><li><a href="services.html">Lighting Design</a></li><li><a href="services.html">Online Consultation</a></li></ul></div>
+        <div>
+          <h4>Studio</h4>
+          <ul>
+            <li>14 Walnut Lane, Suite 4<br />Greenwood, NY 10001</li>
+            <li><a href="mailto:hello@havenly-interiors.com">hello@havenly-interiors.com</a></li>
+            <li><a href="tel:+15551234567">+1 (555) 123-4567</a></li>
+          </ul>
+          <h4 class="mt-3">Newsletter</h4>
+          <form class="newsletter" data-newsletter aria-label="Subscribe to our newsletter">
+            <label class="visually-hidden" for="footer-email">Email address</label>
+            <input id="footer-email" type="email" placeholder="Your email" required />
+            <button class="btn btn-gold" type="submit">Subscribe</button>
+          </form>
+          <small class="muted" data-newsletter-status aria-live="polite" style="display:block;margin-top:.5rem;color:rgba(255,250,242,.7);"></small>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Havenly Interiors Studio. All rights reserved.</span>
+        <span>Designed with care · Crafted in-house</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

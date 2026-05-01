@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" role="img" aria-label="Consultation illustration">
+  <defs>
+    <linearGradient id="bgC" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#fbf4e6"/>
+      <stop offset="100%" stop-color="#e9d8b9"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="480" fill="url(#bgC)"/>
+  <!-- Floor -->
+  <rect x="0" y="380" width="600" height="100" fill="#c9a884"/>
+  <!-- Round table -->
+  <ellipse cx="300" cy="380" rx="200" ry="22" fill="#8a6a48"/>
+  <ellipse cx="300" cy="372" rx="200" ry="20" fill="#a07b54"/>
+  <!-- Floor plan paper -->
+  <g transform="translate(170,300) rotate(-4)">
+    <rect width="260" height="80" rx="6" fill="#fffaf2" stroke="#8a6a48" stroke-width="2"/>
+    <rect x="15" y="15" width="80" height="50" fill="none" stroke="#3a2f24" stroke-width="1.4"/>
+    <rect x="100" y="15" width="60" height="30" fill="none" stroke="#3a2f24" stroke-width="1.4"/>
+    <rect x="100" y="50" width="60" height="20" fill="none" stroke="#3a2f24" stroke-width="1.4"/>
+    <rect x="165" y="15" width="80" height="55" fill="none" stroke="#3a2f24" stroke-width="1.4"/>
+    <line x1="55" y1="15" x2="55" y2="0" stroke="#3a2f24" stroke-width="1.4"/>
+  </g>
+  <!-- Coffee cups -->
+  <g transform="translate(110,330)">
+    <rect width="40" height="34" rx="6" fill="#fffaf2"/>
+    <path d="M40,8 Q52,18 40,28" stroke="#fffaf2" stroke-width="3" fill="none"/>
+    <ellipse cx="20" cy="6" rx="16" ry="4" fill="#3a2f24" opacity="0.5"/>
+  </g>
+  <g transform="translate(450,330)">
+    <rect width="40" height="34" rx="6" fill="#3a2f24"/>
+    <path d="M40,8 Q52,18 40,28" stroke="#3a2f24" stroke-width="3" fill="none"/>
+    <ellipse cx="20" cy="6" rx="16" ry="4" fill="#c39167"/>
+  </g>
+  <!-- Color swatch fan -->
+  <g transform="translate(250,260)">
+    <rect width="120" height="30" rx="4" fill="#c39167"/>
+    <rect y="10" width="120" height="30" rx="4" fill="#88a47b" transform="rotate(8)"/>
+    <rect y="20" width="120" height="30" rx="4" fill="#3a2f24" transform="rotate(16)"/>
+    <rect y="30" width="120" height="30" rx="4" fill="#d4a35a" transform="rotate(24)"/>
+  </g>
+  <!-- Pencil -->
+  <g transform="translate(380,330) rotate(20)">
+    <rect width="80" height="8" rx="2" fill="#d4a35a"/>
+    <polygon points="80,0 92,4 80,8" fill="#3a2f24"/>
+    <rect x="-12" width="12" height="8" fill="#c39167"/>
+  </g>
+  <!-- Wall -->
+  <rect x="40" y="40" width="180" height="180" rx="6" fill="#fffaf2" stroke="#8a6a48" stroke-width="3"/>
+  <text x="60" y="80" font-family="Georgia, serif" font-size="18" fill="#3a2f24">Mood</text>
+  <rect x="60" y="100" width="60" height="60" fill="#c39167"/>
+  <rect x="130" y="100" width="60" height="40" fill="#88a47b"/>
+  <rect x="130" y="150" width="60" height="40" fill="#d4a35a"/>
+  <rect x="60" y="170" width="60" height="20" fill="#3a2f24"/>
+</svg>

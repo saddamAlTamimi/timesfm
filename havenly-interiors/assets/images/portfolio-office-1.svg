@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Modern home office">
+  <rect width="600" height="400" fill="#f4e8d3"/>
+  <rect y="300" width="600" height="100" fill="#a07b54"/>
+  <!-- Shelving -->
+  <rect x="40" y="60" width="200" height="220" fill="#fffaf2" stroke="#8a6a48" stroke-width="3"/>
+  <line x1="40" y1="120" x2="240" y2="120" stroke="#8a6a48" stroke-width="2"/>
+  <line x1="40" y1="180" x2="240" y2="180" stroke="#8a6a48" stroke-width="2"/>
+  <line x1="40" y1="240" x2="240" y2="240" stroke="#8a6a48" stroke-width="2"/>
+  <rect x="60" y="80" width="14" height="36" fill="#3a2f24"/>
+  <rect x="80" y="76" width="14" height="40" fill="#c39167"/>
+  <rect x="100" y="80" width="14" height="36" fill="#7c5b3a"/>
+  <rect x="60" y="140" width="80" height="34" fill="#88a47b"/>
+  <circle cx="180" cy="160" r="14" fill="#d4a35a"/>
+  <rect x="60" y="200" width="160" height="30" fill="#dfe9ef"/>
+  <!-- Desk -->
+  <rect x="280" y="240" width="280" height="14" fill="#7c5b3a"/>
+  <rect x="290" y="254" width="14" height="60" fill="#3a2f24"/>
+  <rect x="540" y="254" width="14" height="60" fill="#3a2f24"/>
+  <!-- Monitor -->
+  <rect x="360" y="170" width="140" height="80" rx="6" fill="#3a2f24"/>
+  <rect x="425" y="250" width="10" height="14" fill="#3a2f24"/>
+  <rect x="400" y="262" width="60" height="6" fill="#3a2f24"/>
+  <!-- Chair -->
+  <rect x="310" y="230" width="50" height="80" rx="10" fill="#c39167"/>
+</svg>

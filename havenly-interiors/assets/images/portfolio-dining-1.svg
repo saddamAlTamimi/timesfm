@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Modern dining space">
+  <rect width="600" height="400" fill="#f0e2c6"/>
+  <rect y="300" width="600" height="100" fill="#a07b54"/>
+  <!-- Pendant lights -->
+  <line x1="200" y1="0" x2="200" y2="80" stroke="#3a2f24" stroke-width="2"/>
+  <line x1="300" y1="0" x2="300" y2="60" stroke="#3a2f24" stroke-width="2"/>
+  <line x1="400" y1="0" x2="400" y2="80" stroke="#3a2f24" stroke-width="2"/>
+  <ellipse cx="200" cy="100" rx="22" ry="18" fill="#d4a35a"/>
+  <ellipse cx="300" cy="80" rx="22" ry="18" fill="#3a2f24"/>
+  <ellipse cx="400" cy="100" rx="22" ry="18" fill="#d4a35a"/>
+  <!-- Table -->
+  <rect x="100" y="240" width="400" height="20" fill="#7c5b3a"/>
+  <rect x="120" y="260" width="14" height="80" fill="#3a2f24"/>
+  <rect x="466" y="260" width="14" height="80" fill="#3a2f24"/>
+  <!-- Chairs -->
+  <rect x="160" y="190" width="50" height="60" rx="6" fill="#3a2f24"/>
+  <rect x="240" y="190" width="50" height="60" rx="6" fill="#3a2f24"/>
+  <rect x="320" y="190" width="50" height="60" rx="6" fill="#3a2f24"/>
+  <rect x="400" y="190" width="50" height="60" rx="6" fill="#3a2f24"/>
+  <!-- Vase -->
+  <ellipse cx="300" cy="230" rx="14" ry="6" fill="#88a47b"/>
+  <rect x="290" y="200" width="20" height="34" rx="4" fill="#88a47b"/>
+  <path d="M300,200 Q295,180 310,170 Q300,160 312,150" stroke="#6f8c66" stroke-width="2" fill="none"/>
+</svg>

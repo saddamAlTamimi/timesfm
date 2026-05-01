@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Modern beige living room project">
+  <defs>
+    <linearGradient id="lv1bg" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#f5ecdf"/>
+      <stop offset="100%" stop-color="#e3d2b5"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#lv1bg)"/>
+  <rect y="290" width="600" height="110" fill="#a07b54"/>
+  <rect x="60" y="60" width="160" height="170" fill="#dfe9ef" stroke="#8a6a48" stroke-width="3"/>
+  <rect x="380" y="80" width="120" height="140" rx="4" fill="#fffaf2" stroke="#8a6a48" stroke-width="3"/>
+  <circle cx="440" cy="140" r="32" fill="#c39167"/>
+  <rect x="100" y="280" width="400" height="80" rx="20" fill="#d9c2a5"/>
+  <rect x="80" y="260" width="60" height="100" rx="16" fill="#b89878"/>
+  <rect x="460" y="260" width="60" height="100" rx="16" fill="#b89878"/>
+  <rect x="170" y="270" width="50" height="50" rx="8" fill="#3a2f24"/>
+  <rect x="380" y="270" width="50" height="50" rx="8" fill="#c39167"/>
+  <ellipse cx="300" cy="380" rx="200" ry="14" fill="#7c5b3a" opacity="0.5"/>
+</svg>

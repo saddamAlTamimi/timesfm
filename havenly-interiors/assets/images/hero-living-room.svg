@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="heroTitle">
+  <title id="heroTitle">Illustration of a luxury living room</title>
+  <defs>
+    <linearGradient id="wall" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#f5ecdf"/>
+      <stop offset="100%" stop-color="#e9dcc6"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#c9a884"/>
+      <stop offset="100%" stop-color="#a07b54"/>
+    </linearGradient>
+    <linearGradient id="sofa" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#d9c2a5"/>
+      <stop offset="100%" stop-color="#b89878"/>
+    </linearGradient>
+    <radialGradient id="lamp" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#ffe9b8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#ffe9b8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- Wall -->
+  <rect x="0" y="0" width="800" height="430" fill="url(#wall)"/>
+  <!-- Floor -->
+  <polygon points="0,430 800,430 800,600 0,600" fill="url(#floor)"/>
+  <!-- Wall trim -->
+  <line x1="0" y1="430" x2="800" y2="430" stroke="#8a6a48" stroke-width="2"/>
+  <!-- Window frame -->
+  <rect x="80" y="80" width="220" height="220" rx="6" fill="#fffaf2" stroke="#8a6a48" stroke-width="3"/>
+  <line x1="190" y1="80" x2="190" y2="300" stroke="#8a6a48" stroke-width="2"/>
+  <line x1="80" y1="190" x2="300" y2="190" stroke="#8a6a48" stroke-width="2"/>
+  <!-- Sky in window -->
+  <rect x="83" y="83" width="214" height="214" fill="#dfe9ef"/>
+  <circle cx="250" cy="140" r="22" fill="#fff3cf"/>
+  <!-- Curtains -->
+  <path d="M55,75 Q70,180 60,310 L80,310 L80,80 Z" fill="#e7d5b8"/>
+  <path d="M325,75 Q310,180 320,310 L300,310 L300,80 Z" fill="#e7d5b8"/>
+  <!-- Wall art -->
+  <rect x="430" y="120" width="120" height="160" rx="4" fill="#fffaf2" stroke="#8a6a48" stroke-width="3"/>
+  <circle cx="490" cy="190" r="35" fill="#c39167" opacity="0.85"/>
+  <rect x="455" y="225" width="70" height="40" fill="#7c5b3a" opacity="0.7"/>
+  <rect x="580" y="140" width="90" height="120" rx="4" fill="#fffaf2" stroke="#8a6a48" stroke-width="3"/>
+  <path d="M590,250 L610,200 L630,230 L660,180 L660,250 Z" fill="#8a6a48" opacity="0.6"/>
+  <!-- Floor lamp -->
+  <line x1="720" y1="430" x2="720" y2="200" stroke="#3a2f24" stroke-width="3"/>
+  <ellipse cx="720" cy="430" rx="22" ry="6" fill="#3a2f24"/>
+  <path d="M695,200 L745,200 L735,160 L705,160 Z" fill="#d4a35a"/>
+  <circle cx="720" cy="200" r="80" fill="url(#lamp)"/>
+  <!-- Sofa -->
+  <rect x="210" y="350" width="380" height="90" rx="20" fill="url(#sofa)"/>
+  <rect x="200" y="320" width="60" height="120" rx="18" fill="#b89878"/>
+  <rect x="540" y="320" width="60" height="120" rx="18" fill="#b89878"/>
+  <rect x="220" y="430" width="360" height="22" rx="6" fill="#8a6a48"/>
+  <line x1="240" y1="452" x2="240" y2="478" stroke="#3a2f24" stroke-width="4"/>
+  <line x1="560" y1="452" x2="560" y2="478" stroke="#3a2f24" stroke-width="4"/>
+  <!-- Cushions -->
+  <rect x="270" y="335" width="60" height="60" rx="10" fill="#3a2f24" opacity="0.85"/>
+  <rect x="470" y="335" width="60" height="60" rx="10" fill="#c39167"/>
+  <!-- Coffee table -->
+  <ellipse cx="400" cy="500" rx="120" ry="20" fill="#7c5b3a"/>
+  <rect x="290" y="490" width="220" height="14" rx="6" fill="#5a4128"/>
+  <line x1="310" y1="500" x2="310" y2="540" stroke="#3a2f24" stroke-width="3"/>
+  <line x1="490" y1="500" x2="490" y2="540" stroke="#3a2f24" stroke-width="3"/>
+  <!-- Plant -->
+  <rect x="660" y="380" width="50" height="50" rx="6" fill="#8a6a48"/>
+  <path d="M685,380 C660,330 700,310 685,270 C720,300 720,360 685,380 Z" fill="#6f8c66"/>
+  <path d="M685,380 C700,340 730,335 740,300 C745,340 720,375 685,380 Z" fill="#88a47b"/>
+  <!-- Rug -->
+  <ellipse cx="400" cy="555" rx="280" ry="28" fill="#d9c2a5" opacity="0.5"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Modern villa interior">
+  <rect width="600" height="400" fill="#f5ecdf"/>
+  <rect y="290" width="600" height="110" fill="#a07b54"/>
+  <!-- Double height window -->
+  <rect x="60" y="60" width="240" height="220" fill="#dfe9ef" stroke="#8a6a48" stroke-width="3"/>
+  <line x1="180" y1="60" x2="180" y2="280" stroke="#8a6a48" stroke-width="2"/>
+  <!-- Sectional sofa -->
+  <rect x="320" y="220" width="240" height="80" rx="14" fill="#d9c2a5"/>
+  <rect x="340" y="200" width="60" height="40" rx="8" fill="#3a2f24"/>
+  <rect x="420" y="200" width="60" height="40" rx="8" fill="#c39167"/>
+  <!-- Coffee table -->
+  <ellipse cx="430" cy="320" rx="100" ry="12" fill="#5a4128"/>
+  <!-- Wall art -->
+  <rect x="380" y="80" width="160" height="100" fill="#fffaf2" stroke="#8a6a48" stroke-width="3"/>
+  <path d="M400,160 L430,120 L470,150 L520,90 L520,160 Z" fill="#88a47b"/>
+</svg>
